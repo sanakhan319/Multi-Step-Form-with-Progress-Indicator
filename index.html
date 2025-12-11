@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <div class="card" role="region" aria-labelledby="formTitle">
+      <header class="card-head">
+        <div>
+          <div id="formTitle" class="title">Multi-Step Form</div>
+          <p class="small">Complete the form step-by-step. Your progress is autosaved.</p>
+        </div>
+      </header>
+
+      <!-- Progress bar -->
+      <div class="progress-wrap">
+        <div class="progress-bar"><i id="progressFill"></i></div>
+        <div class="steps-labels">
+          <span>Account</span>
+          <span>Profile</span>
+          <span>Preferences</span>
+          <span>Review</span>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form id="multiForm" novalidate>
+
+        <!-- Step 1 -->
+        <fieldset data-step="1" class="active">
+          <h3 class="small">Account</h3>
+          <div class="row">
+            <div class="field">
+              <label>Email *</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="field">
+              <label>Username *</label>
+              <input id="username" name="username" type="text" required />
+            </div>
+          </div>
+          <div id="err1" class="valid-error"></div>
+        </fieldset>
+
+        <!-- Step 2 -->
+        <fieldset data-step="2">
+          <h3 class="small">Profile</h3>
+          <div class="row">
+            <div class="field">
+              <label>First Name</label>
+              <input id="first" name="first" type="text" />
+            </div>
+            <div class="field">
+              <label>Last Name</label>
+              <input id="last" name="last" type="text" />
+            </div>
+          </div>
+          <label>Bio</label>
+          <textarea id="bio" name="bio" rows="3"></textarea>
+          <div id="err2" class="valid-error"></div>
+        </fieldset>
+
+        <!-- Step 3 -->
+        <fieldset data-step="3">
+          <h3 class="small">Preferences</h3>
+          <div class="row">
+            <div class="field">
+              <label>Favorite Color</label>
+              <select id="color" name="color">
+                <option value="">Choose...</option>
+                <option>Blue</option>
+                <option>Green</option>
+                <option>Purple</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Newsletter</label>
+              <select id="newsletter" name="newsletter">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+              </select>
+            </div>
+          </div>
+          <div id="err3" class="valid-error"></div>
+        </fieldset>
+
+        <!-- Step 4 -->
+        <fieldset data-step="4">
+          <h3 class="small">Review & Submit</h3>
+          <div class="summary" id="summaryBlock">
+            <dl id="summaryList"></dl>
+          </div>
+          <div id="err4" class="valid-error"></div>
+        </fieldset>
+
+        <!-- Buttons -->
+        <div class="actions">
+          <div class="left small" id="saveMsg">Autosaved</div>
+          <div>
+            <button type="button" class="btn ghost" id="prevBtn">Previous</button>
+            <button type="button" class="btn primary" id="nextBtn">Next</button>
+            <button type="submit" class="btn primary" id="submitBtn" style="display:none;">Submit</button>
+          </div>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+    
+</body>
+<script src="app.js"></script>
+</html>

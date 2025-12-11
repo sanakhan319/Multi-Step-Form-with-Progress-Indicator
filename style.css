@@ -1,0 +1,119 @@
+:root {
+  --bg:#f7fafc;
+  --card:#fff;
+  --accent:#4f46e5;
+  --muted:#64748b;
+  --danger:#ef4444;
+}
+
+body {
+  margin:0;
+  background:#f1f5f9;
+  font-family:Arial, sans-serif;
+}
+
+.wrap {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:20px;
+}
+
+.card {
+  width:100%;
+  max-width:700px;
+  background:#fff;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 5px 25px rgba(0,0,0,0.08);
+}
+
+.title {
+  font-size:22px;
+  font-weight:bold;
+}
+
+/* Progress bar */
+.progress-bar {
+  background:#e6e6e6;
+  height:10px;
+  border-radius:10px;
+  overflow:hidden;
+}
+.progress-bar i {
+  height:100%;
+  width:0;
+  background:var(--accent);
+  display:block;
+  transition:0.5s;
+}
+
+.steps-labels {
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  margin-top:6px;
+}
+
+/* Steps */
+fieldset {
+  border:0;
+  display:none;
+}
+fieldset.active {
+  display:block;
+}
+
+.row {
+  display:flex;
+  gap:15px;
+}
+.field {
+  flex:1;
+}
+
+input, select, textarea {
+  width:100%;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+  margin-bottom:10px;
+}
+
+.valid-error {
+  color:var(--danger);
+  font-size:13px;
+}
+
+/* Buttons */
+.actions {
+  margin-top:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.btn {
+  padding:10px 15px;
+  border:0;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn.primary {
+  background:var(--accent);
+  color:white;
+}
+.btn.ghost {
+  background:#eee;
+  color:#333;
+}
+
+/* Summary */
+.summary {
+  background:#f9fafb;
+  border:1px solid #e5e7eb;
+  padding:15px;
+  border-radius:8px;
+}
